@@ -1,0 +1,13 @@
+# Игнор папки сборки
+**/firmware/build/
+**/firmware/sdkconfig.old
+
+# Игнор настроек Eclipse
+**/firmware/.project
+**/firmware/.cproject
+**/firmware/.settings/
+**/firmware/.clangd/
+
+/backend/backend
+/backend/*.exe
+/backend/*.bin
